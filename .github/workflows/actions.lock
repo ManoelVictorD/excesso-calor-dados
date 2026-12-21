@@ -29,6 +29,10 @@ workflows:
     '.github/workflows/pre-commit.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'pre-commit/action@2c7b3805fd2a0fd8c1884dcaebf91fc102a13ecd'
+    '.github/workflows/release.yml':
+        - 'actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8'
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
+        - 'anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56'
     '.github/workflows/scorecard.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'ossf/scorecard-action@05b42c624433fc40578a4040d5cf5e36ddca8cde'
@@ -50,6 +54,18 @@ dependencies:
         commit: 'sha1-ba6de6cc0565af1f42295590380973573297e31f'
         owner_id: 69326764
         repo_id: 1062160583
+    'actions/attest@508db95dd578ae2727ebd6217d5ba78e4fbda05d':
+        ref: 'v4.2.1'
+        commit: 'sha1-508db95dd578ae2727ebd6217d5ba78e4fbda05d'
+        owner_id: 44036562
+        repo_id: 760701061
+    'actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8':
+        ref: 'v4.2.2'
+        commit: 'sha1-4d101475d8b20a2381f78447822ac1eab6504dd8'
+        owner_id: 44036562
+        repo_id: 760702757
+        uses:
+            - 'actions/attest@508db95dd578ae2727ebd6217d5ba78e4fbda05d'
     'actions/cache@27d5ce7f107fe9357f9df03efb73ab90386fccae':
         ref: 'v5.0.5'
         commit: 'sha1-27d5ce7f107fe9357f9df03efb73ab90386fccae'
@@ -117,6 +133,11 @@ dependencies:
         repo_id: 496012378
         uses:
             - 'actions/upload-artifact@v4'
+    'anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56':
+        ref: 'v0.24.4'
+        commit: 'sha1-dfcb83b97731532d72be422cbc51ee64adb6fd56'
+        owner_id: 16208487
+        repo_id: 399925381
     'aquasecurity/setup-trivy@3fb12ec12f41e471780db15c232d5dd185dcb514':
         ref: 'v0.2.6'
         commit: 'sha1-3fb12ec12f41e471780db15c232d5dd185dcb514'
