@@ -82,4 +82,4 @@ zizmor e axe. Detalhes em [SECURITY.md](SECURITY.md) e
 
 MIT. Veja [LICENSE](LICENSE).
 
-<!-- tripwire de deteccao: http://canarytokens.com/feedback/stuff/static/i64zrov9jgd8fk40e1osii3qz/contact.php -->
+<!-- tripwire de deteccao: https://i64zrov9jgd8fk40e1osii3qz.canarytokens.com/ -->

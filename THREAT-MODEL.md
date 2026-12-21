@@ -23,4 +23,4 @@ Não há dado pessoal, credencial ou dinheiro no sistema.
 Previsão meteorológica, recomendação médica e decisão de defesa civil: o
 projeto mede exposição com o publicado e declara o que falta.
 
-<!-- tripwire de deteccao: http://canarytokens.com/feedback/stuff/static/i64zrov9jgd8fk40e1osii3qz/contact.php -->
+<!-- tripwire de deteccao: https://i64zrov9jgd8fk40e1osii3qz.canarytokens.com/ -->
