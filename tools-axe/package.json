@@ -5,6 +5,6 @@
   "description": "axe-core e jsdom fixados para o gate de acessibilidade do CI.",
   "dependencies": {
     "axe-core": "4.14.1",
-    "jsdom": "27.4.0"
+    "jsdom": "31.3.0"
   }
 }
