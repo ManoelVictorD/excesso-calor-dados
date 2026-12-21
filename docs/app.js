@@ -28,7 +28,9 @@ function iniciar() {
   const dados = window.DADOS_CALOR;
   const estado = document.getElementById("estado");
   if (!dados || !Array.isArray(dados.ranking_demo)) {
-    estado.textContent = "Erro: os dados da demonstração não carregaram. Recarregue a página.";
+    estado.className = "erro";
+    estado.removeAttribute("aria-busy");
+    estado.textContent = "Erro: os dados da demonstração não carregaram. Recarregue a página para tentar de novo.";
     return;
   }
   const ranking = dados.ranking_demo;
@@ -103,6 +105,8 @@ function iniciar() {
 
   [selUf, selNivel, busca, peso].forEach((el) =>
     el.addEventListener("input", renderizar));
+  estado.className = "";
+  estado.removeAttribute("aria-busy");
   renderizar();
 }
 

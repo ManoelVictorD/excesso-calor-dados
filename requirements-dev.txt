@@ -7,3 +7,6 @@ nbconvert==7.17.2
 ipykernel==6.29.5
 jupyter_client==8.6.3
 mypy==2.5.0
+ruff==0.17.7
+playwright==1.57.0
+pillow==13.0.0

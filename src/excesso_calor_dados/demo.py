@@ -22,7 +22,7 @@ ALERTAS_DEMO = ("amarelo", "laranja", "laranja", "vermelho")
 def gerar_municipios_demo(semente: int, quantidade: int = 60) -> list[dict]:
     if quantidade <= 0 or quantidade > 5000:
         raise ValueError("quantidade de demonstracao fora do intervalo seguro")
-    rng = random.Random(semente)
+    rng = random.Random(semente)  # noqa: S311 - serie sintetica deterministica, nunca cripto
     linhas: list[dict] = []
     for i in range(1, quantidade + 1):
         uf = UFS_DEMO[(i - 1) % len(UFS_DEMO)]

@@ -73,3 +73,11 @@ footer{margin-top:3rem;border-top:2px solid var(--linha);padding-top:1rem}
   html{scroll-behavior:auto}
   .mercurio,.barra{transition:none}
 }
+#estado.carregando{color:var(--brasa)}
+#estado.erro{color:#8f1d04;background:#fbe3bb;border:1px solid var(--brasa);
+  padding:.8rem 1rem}
+select:disabled,input:disabled{opacity:.55;cursor:not-allowed}
+td{overflow-wrap:anywhere}
+@media (prefers-reduced-motion:reduce){
+  #estado.carregando{animation:none}
+}

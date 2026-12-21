@@ -1,1 +1,10 @@
+# Donos do repositorio e caminhos sensiveis (baseline A70).
 * @ManoelVictorD
+/.claude/ @ManoelVictorD
+/.gemini/ @ManoelVictorD
+/.cursor/ @ManoelVictorD
+/.vscode/ @ManoelVictorD
+/.github/workflows/ @ManoelVictorD
+/THREAT-MODEL.md @ManoelVictorD
+/SECURITY.md @ManoelVictorD
+/data/ @ManoelVictorD

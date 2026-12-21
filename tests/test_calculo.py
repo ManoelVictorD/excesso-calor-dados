@@ -1,6 +1,11 @@
 import pytest
 
-from excesso_calor_dados.calculo import Pesos, faixa_exposicao, indice_exposicao, pessoas_vulneraveis
+from excesso_calor_dados.calculo import (
+    Pesos,
+    faixa_exposicao,
+    indice_exposicao,
+    pessoas_vulneraveis,
+)
 
 BASE = dict(nivel_calor="extremo", alerta="vermelho", populacao=100_000,
             idosos_60_mais=20_000, criancas_0_4=6_000, populacao_referencia=100_000)

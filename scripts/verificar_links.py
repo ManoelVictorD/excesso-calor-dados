@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """Confere links relativos de Markdown e HTML versionados."""
 import re
-import sys
 from pathlib import Path
 
 if __name__ == "__main__":

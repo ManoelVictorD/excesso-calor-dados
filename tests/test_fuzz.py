@@ -6,7 +6,7 @@ from excesso_calor_dados.calculo import faixa_exposicao, indice_exposicao
 
 
 def test_fuzz_indice_sempre_no_intervalo():
-    rng = random.Random(42)
+    rng = random.Random(42)  # noqa: S311 - fuzz deterministico
     for _ in range(500):
         populacao = rng.randint(100, 2_000_000)
         idosos = rng.randint(0, populacao // 3)
@@ -21,7 +21,7 @@ def test_fuzz_indice_sempre_no_intervalo():
 
 
 def test_fuzz_entradas_absurdas_reprovam():
-    rng = random.Random(7)
+    rng = random.Random(7)  # noqa: S311 - fuzz deterministico
     for _ in range(100):
         with pytest.raises(ValueError):
             indice_exposicao(nivel_calor="extremo", alerta="vermelho",
