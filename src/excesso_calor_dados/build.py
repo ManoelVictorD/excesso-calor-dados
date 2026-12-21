@@ -177,7 +177,7 @@ def construir(raiz: Path = RAIZ) -> dict:
     )
     campos = list(ranking[0].keys())
     with (processado / "agregados_demo.csv").open("w", newline="", encoding="utf-8") as arq:
-        escritor = csv.DictWriter(arq, fieldnames=campos)
+        escritor = csv.DictWriter(arq, fieldnames=campos, lineterminator="\n")
         escritor.writeheader()
         escritor.writerows(ranking)
     pl.DataFrame(ranking).write_parquet(processado / "agregados_demo.parquet")

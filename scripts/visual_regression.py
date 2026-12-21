@@ -64,6 +64,9 @@ def main() -> int:
                     fracao = _diferenca(captura, destino.read_bytes())
                     print(f"{nome}: diferenca {fracao:.4%}")
                     if fracao > TOLERANCIA:
+                        atuais = RAIZ / "tests" / "visual-actual"
+                        atuais.mkdir(parents=True, exist_ok=True)
+                        (atuais / f"{nome}.png").write_bytes(captura)
                         falhas.append(
                             f"{nome}: diferenca {fracao:.4%} acima da tolerancia"
                         )
