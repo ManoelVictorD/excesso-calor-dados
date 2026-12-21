@@ -1,0 +1,16 @@
+name: Uptime do painel
+on:
+  schedule:
+    - cron: "41 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  uptime:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Painel responde 200 com o título esperado
+        run: |
+          corpo=$(curl -fsSL --max-time 30 https://manoelvictord.github.io/excesso-calor-dados/)
+          echo "$corpo" | grep -q "Excesso de Calor em Dados"

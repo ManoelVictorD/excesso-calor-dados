@@ -1,0 +1,75 @@
+:root{
+  --creme:#fbf0dc; --papel:#fff8ec; --terra:#3b2314; --brasa:#c33a12;
+  --solar:#e8910c; --caatinga:#4a6b2f; --linha:#d9b98a; --foco:#7a1f08;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--creme);color:var(--terra);
+  font-family:"Segoe UI",system-ui,-apple-system,sans-serif;line-height:1.55}
+.pular{position:absolute;left:-999px;top:0;background:var(--terra);color:var(--creme);
+  padding:.75rem 1rem;z-index:10}
+.pular:focus{left:0}
+.moldura{display:grid;grid-template-columns:7rem 1fr;max-width:78rem;margin:0 auto}
+.termometro{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;
+  align-items:center;gap:.75rem;padding:1.5rem 0;background:linear-gradient(180deg,#f6ddae,var(--creme))}
+.marca-vertical{writing-mode:vertical-rl;transform:rotate(180deg);letter-spacing:.18em;
+  text-transform:uppercase;font-size:.72rem;color:var(--brasa);font-weight:700}
+.tubo{width:1.4rem;flex:1;background:var(--papel);border:2px solid var(--terra);
+  border-radius:1rem;position:relative;overflow:hidden}
+.mercurio{position:absolute;bottom:0;left:0;right:0;height:12%;
+  background:linear-gradient(180deg,var(--solar),var(--brasa));
+  transition:height 1.2s ease}
+.bulbo{width:3.2rem;height:3.2rem;border-radius:50%;background:var(--brasa);
+  border:2px solid var(--terra)}
+.graus{font-family:Georgia,serif;font-size:1.6rem;font-weight:700;color:var(--brasa)}
+main{padding:2.5rem clamp(1rem,4vw,3.5rem) 3rem;min-width:0}
+.chapeu{text-transform:uppercase;letter-spacing:.16em;font-size:.78rem;
+  color:var(--caatinga);font-weight:700;margin:0}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2rem,5.2vw,3.6rem);
+  line-height:1.05;margin:.4rem 0 1rem;color:var(--brasa);max-width:16ch}
+h2{font-family:Georgia,serif;font-size:clamp(1.35rem,2.6vw,1.9rem);margin:2.2rem 0 .7rem}
+.linha-fina{font-size:1.12rem;max-width:62ch}
+.recortes{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.6rem}
+.recorte{background:var(--papel);border:1px solid var(--linha);border-top:.55rem solid var(--solar);
+  padding:1.1rem;border-radius:.35rem}
+.recorte-brasa{border-top-color:var(--brasa)}
+.recorte-terra{border-top-color:var(--terra)}
+.numero{font-family:Georgia,serif;font-size:3rem;font-weight:700;line-height:1;color:var(--brasa)}
+.recorte h2{font-size:1.08rem;margin:.45rem 0 .3rem}
+.recorte p{margin:0}
+.aviso{border-left:.45rem solid var(--solar);background:var(--papel);
+  padding:.8rem 1rem;max-width:72ch}
+.controles{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));
+  gap:1rem;margin:1.2rem 0}
+label{display:flex;flex-direction:column;gap:.35rem;font-weight:600}
+select,input[type="search"]{min-height:44px;padding:.55rem .7rem;border:2px solid var(--terra);
+  border-radius:.35rem;background:#fff;color:var(--terra);font:inherit}
+input[type="range"]{min-height:44px;accent-color:var(--brasa);width:100%}
+select:hover,input:hover{border-color:var(--brasa)}
+:focus-visible{outline:3px solid var(--foco);outline-offset:2px}
+#estado{font-weight:600;color:var(--caatinga)}
+.tabela-caixa{overflow-x:auto;background:var(--papel);border:1px solid var(--linha)}
+table{border-collapse:collapse;width:100%;min-width:44rem}
+th,td{padding:.55rem .7rem;text-align:left;border-bottom:1px solid var(--linha)}
+thead th{background:var(--terra);color:var(--creme)}
+tbody tr{cursor:pointer}
+tbody tr:hover{background:#fbe3bb}
+tbody tr:active{background:#f6cf92}
+.barra{display:block;height:.55rem;background:linear-gradient(90deg,var(--solar),var(--brasa));
+  border-radius:1rem;margin-top:.25rem;transition:width .5s ease}
+.vazio,.detalhe{background:var(--papel);border:1px dashed var(--brasa);
+  padding:1rem;margin-top:1rem}
+.metodo li{margin-bottom:.6rem;max-width:72ch}
+a{color:var(--brasa);font-weight:600}
+footer{margin-top:3rem;border-top:2px solid var(--linha);padding-top:1rem}
+@media (max-width:760px){
+  .moldura{grid-template-columns:3.4rem 1fr}
+  .marca-vertical{display:none}
+  .recortes{grid-template-columns:1fr}
+  .graus{font-size:1rem}
+  main{padding:1.4rem 1rem 2.5rem}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .mercurio,.barra{transition:none}
+}

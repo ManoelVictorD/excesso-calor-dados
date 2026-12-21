@@ -1,0 +1,5 @@
+Contact: https://github.com/ManoelVictorD/excesso-calor-dados/security/advisories/new
+Expires: 2027-12-21T00:00:00.000Z
+Preferred-Languages: pt, en
+Canonical: https://manoelvictord.github.io/excesso-calor-dados/.well-known/security.txt
+Policy: https://github.com/ManoelVictorD/excesso-calor-dados/blob/main/SECURITY.md

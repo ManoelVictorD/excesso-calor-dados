@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="description" content="446 municípios em calor severo ou extremo e 147 sob alerta vermelho: análise reproduzível de quem está mais exposto, cruzando alerta, população e faixa etária.">
+<title>Excesso de Calor em Dados: quem está mais exposto</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<div class="moldura">
+  <aside class="termometro" aria-hidden="true">
+    <span class="marca-vertical">boletim de calor · dezembro de 2026</span>
+    <div class="tubo"><div class="mercurio" id="mercurio"></div></div>
+    <div class="bulbo"></div>
+    <span class="graus">446</span>
+  </aside>
+  <main id="conteudo">
+    <header>
+      <p class="chapeu">Análise de dados · DuckDB e Polars · recorte declarado</p>
+      <h1>Quem está mais exposto ao calor severo</h1>
+      <p class="linha-fina">Em 14/12/2026, o Painel de Excesso de Calor do Ministério da
+      Saúde mostrava <strong>446 municípios</strong> em calor severo ou extremo. Em
+      19/12/2026, o INMET manteve alerta vermelho de onda de calor para
+      <strong>147 municípios</strong> de BA, TO, PI, MG e GO. São recortes diferentes:
+      a sobreposição não foi publicada, então aqui os totais nunca são somados.</p>
+    </header>
+
+    <section class="recortes" aria-label="Recortes publicados">
+      <article class="recorte recorte-brasa">
+        <span class="numero">446</span>
+        <h2>municípios em calor severo ou extremo</h2>
+        <p>Ministério da Saúde, Painel de Excesso de Calor, 14/12/2026.</p>
+      </article>
+      <article class="recorte recorte-solar">
+        <span class="numero">147</span>
+        <h2>municípios sob alerta vermelho</h2>
+        <p>INMET, onda de calor em BA, TO, PI, MG e GO, 19/12/2026.</p>
+      </article>
+      <article class="recorte recorte-terra">
+        <span class="numero">?</span>
+        <h2>população e idosos expostos</h2>
+        <p>Não publicado: exige a lista municipal cruzada com população e faixa
+        etária. Ausência declarada, nunca zero inventado.</p>
+      </article>
+    </section>
+
+    <section aria-labelledby="titulo-ranking">
+      <h2 id="titulo-ranking">Ranking de exposição, demonstração rotulada</h2>
+      <p class="aviso">O microdado municipal ainda não foi publicado. O ranking abaixo
+      roda sobre série sintética determinística, com semente declarada, para provar o
+      método: índice que combina nível de calor, alerta, parcela de idosos de 60 anos
+      ou mais, parcela de crianças de 0 a 4 anos e população. Nenhum município real
+      aparece aqui. A ingestão do arquivo real está pronta e testada no repositório.</p>
+
+      <div class="controles">
+        <label>UF
+          <select id="filtro-uf"><option value="">Todas</option></select>
+        </label>
+        <label>Nível de calor
+          <select id="filtro-nivel">
+            <option value="">Todos</option>
+            <option value="moderado">Moderado</option>
+            <option value="severo">Severo</option>
+            <option value="extremo">Extremo</option>
+          </select>
+        </label>
+        <label>Buscar
+          <input id="busca" type="search" placeholder="DEMO-001" autocomplete="off">
+        </label>
+        <label>Peso dos idosos no índice: <output id="peso-saida">20</output>
+          <input id="peso-idosos" type="range" min="0" max="40" step="5" value="20">
+        </label>
+      </div>
+      <p id="estado" role="status" aria-live="polite">Carregando demonstração…</p>
+      <div class="tabela-caixa">
+        <table>
+          <thead><tr>
+            <th scope="col">#</th><th scope="col">Município</th><th scope="col">UF</th>
+            <th scope="col">Calor</th><th scope="col">Alerta</th>
+            <th scope="col">Índice</th><th scope="col">Faixa</th>
+            <th scope="col">Pessoas vulneráveis</th>
+          </tr></thead>
+          <tbody id="corpo-tabela"></tbody>
+        </table>
+      </div>
+      <p id="vazio" class="vazio" hidden>Nenhum município da demonstração passa nesse
+      filtro. Afrouxe a UF, o nível ou a busca.</p>
+      <div id="detalhe" class="detalhe" hidden></div>
+    </section>
+
+    <section aria-labelledby="titulo-metodo">
+      <h2 id="titulo-metodo">Método em uma leitura</h2>
+      <ol class="metodo">
+        <li><strong>Recorte antes do número.</strong> Cada fato carrega fonte e data; o
+        que a fonte não publica entra como não publicado.</li>
+        <li><strong>Dois motores, um resultado.</strong> DuckDB e Polars calculam os
+        mesmos agregados por caminhos independentes; divergência reprova a construção.</li>
+        <li><strong>Peso declarado.</strong> O índice expõe os pesos e o controle acima
+        recalcula o ranking ao vivo, para ninguém aceitar ponderação escondida.</li>
+        <li><strong>Frescor com validade.</strong> O recorte vale até 15/01/2027 e o
+        pipeline falha alto depois disso, pedindo nova coleta.</li>
+      </ol>
+      <p>Detalhes em <a href="metodologia.html">metodologia</a> e
+      <a href="fontes.html">fontes</a>. Código, notebook e dados em
+      <a href="https://github.com/ManoelVictorD/excesso-calor-dados">github.com/ManoelVictorD/excesso-calor-dados</a>.</p>
+    </section>
+    <footer>
+      <p>Excesso de Calor em Dados · licença MIT · nenhum dado pessoal coletado ·
+      demonstração sintética rotulada em toda linha.</p>
+    </footer>
+  </main>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Metodologia: Excesso de Calor em Dados</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+<p class="chapeu">Excesso de Calor em Dados</p>
+<h1>Metodologia</h1>
+<p>Dois recortes publicados sustentam o projeto: 446 municípios em calor severo ou
+extremo (Ministério da Saúde, Painel de Excesso de Calor, 14/12/2026) e 147
+municípios sob alerta vermelho de onda de calor em BA, TO, PI, MG e GO (INMET,
+19/12/2026). A sobreposição entre os conjuntos não foi publicada; os totais nunca
+são somados e a população exposta entra como aguardando microdado.</p>
+<h2>Índice de exposição</h2>
+<p>Por município, o índice de 0 a 100 combina nível de calor (peso 40), alerta
+vigente (20), parcela de idosos de 60 anos ou mais (20, saturando em 35% da
+população), parcela de crianças de 0 a 4 anos (10, saturando em 12%) e população em
+escala logarítmica contra o maior município do recorte (10). Pesos são premissas
+declaradas em código e o painel permite variar o peso dos idosos ao vivo.</p>
+<h2>Demonstração e microdado real</h2>
+<p>Sem a lista municipal publicada, o ranking usa série sintética determinística com
+semente 20261221, rotulada em toda linha. A ingestão real aceita CSV com código IBGE,
+município, UF, população, idosos, crianças, nível de calor e alerta, valida esquema
+e domínio e reproduz o mesmo ranking sem mudar o método.</p>
+<h2>Conferência</h2>
+<p>DuckDB e Polars calculam os mesmos agregados por caminhos independentes e a
+construção reprova se divergirem. O recorte vale até 15/01/2027; depois disso o
+pipeline de frescor falha pedindo nova coleta.</p>
+<p><a href="index.html">Voltar ao painel</a> · <a href="fontes.html">Fontes</a></p>
+</main>
+</body>
+</html>

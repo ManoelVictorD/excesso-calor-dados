@@ -1,0 +1,14 @@
+name: Erro
+description: Algo errado nos dados, no cálculo ou na página
+labels: [bug]
+body:
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que aconteceu
+    validations:
+      required: true
+  - type: input
+    id: fonte
+    attributes:
+      label: Fonte e data do fato correto, se for dado

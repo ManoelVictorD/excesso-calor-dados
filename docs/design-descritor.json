@@ -1,0 +1,6 @@
+{"projeto": "excesso-calor-dados", "arquetipo": "boletim-editorial-com-termometro-lateral",
+ "paleta": ["#fbf0dc", "#3b2314", "#c33a12", "#e8910c", "#4a6b2f"],
+ "tipografia": "Georgia serifada editorial + sistema sem serifa",
+ "layout": "rail vertical de termometro + coluna editorial assimetrica",
+ "movimento": "mercurio sobe ate o indice do filtro; barras de ranking",
+ "anti_referencias": ["grade generica de cartoes", "paleta de projeto irmao", "numero sem fonte"]}

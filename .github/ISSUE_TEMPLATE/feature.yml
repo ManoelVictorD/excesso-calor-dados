@@ -1,0 +1,10 @@
+name: Melhoria
+description: Nova análise, recorte ou cruzamento
+labels: [enhancement]
+body:
+  - type: textarea
+    id: ideia
+    attributes:
+      label: Qual dor isso resolve e para quem
+    validations:
+      required: true

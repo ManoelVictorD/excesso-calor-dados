@@ -1,0 +1,337 @@
+{
+  "cross_check": "duckdb_e_polars_conferem",
+  "demonstracao": {
+    "municipios": 60,
+    "origem": "demonstracao_sintetica",
+    "pessoas_vulneraveis_total": 578652,
+    "populacao_total": 2090555,
+    "por_nivel": [
+      {
+        "municipios": 12,
+        "nivel_calor": "extremo",
+        "populacao": 510892
+      },
+      {
+        "municipios": 21,
+        "nivel_calor": "moderado",
+        "populacao": 788364
+      },
+      {
+        "municipios": 27,
+        "nivel_calor": "severo",
+        "populacao": 791299
+      }
+    ],
+    "por_uf": [
+      {
+        "indice_medio": 59.12,
+        "municipios": 8,
+        "pessoas_vulneraveis": 45145,
+        "populacao": 182533,
+        "uf": "BA"
+      },
+      {
+        "indice_medio": 57.87,
+        "municipios": 7,
+        "pessoas_vulneraveis": 44792,
+        "populacao": 182993,
+        "uf": "CE"
+      },
+      {
+        "indice_medio": 53.09,
+        "municipios": 7,
+        "pessoas_vulneraveis": 71022,
+        "populacao": 251057,
+        "uf": "GO"
+      },
+      {
+        "indice_medio": 59.23,
+        "municipios": 7,
+        "pessoas_vulneraveis": 45557,
+        "populacao": 165569,
+        "uf": "MA"
+      },
+      {
+        "indice_medio": 50.06,
+        "municipios": 8,
+        "pessoas_vulneraveis": 160973,
+        "populacao": 560730,
+        "uf": "MG"
+      },
+      {
+        "indice_medio": 62.32,
+        "municipios": 8,
+        "pessoas_vulneraveis": 65750,
+        "populacao": 253465,
+        "uf": "PI"
+      },
+      {
+        "indice_medio": 57.13,
+        "municipios": 7,
+        "pessoas_vulneraveis": 68225,
+        "populacao": 233567,
+        "uf": "SP"
+      },
+      {
+        "indice_medio": 54.93,
+        "municipios": 8,
+        "pessoas_vulneraveis": 77188,
+        "populacao": 260641,
+        "uf": "TO"
+      }
+    ],
+    "semente": 20261221,
+    "topo_ranking": [
+      {
+        "alerta": "vermelho",
+        "codigo": "DEMO-019",
+        "criancas_0_4": 391,
+        "faixa": "critica",
+        "idosos_60_mais": 1029,
+        "indice_exposicao": 88.86,
+        "municipio": "Municipio demonstrativo 019",
+        "nivel_calor": "extremo",
+        "origem": "demonstracao_sintetica",
+        "pessoas_vulneraveis": 1420,
+        "populacao": 4145,
+        "posicao": 1,
+        "uf": "PI",
+        "umidade_minima_pct": 21
+      },
+      {
+        "alerta": "vermelho",
+        "codigo": "DEMO-007",
+        "criancas_0_4": 6667,
+        "faixa": "critica",
+        "idosos_60_mais": 11209,
+        "indice_exposicao": 84.62,
+        "municipio": "Municipio demonstrativo 007",
+        "nivel_calor": "extremo",
+        "origem": "demonstracao_sintetica",
+        "pessoas_vulneraveis": 17876,
+        "populacao": 77620,
+        "posicao": 2,
+        "uf": "CE",
+        "umidade_minima_pct": 23
+      },
+      {
+        "alerta": "vermelho",
+        "codigo": "DEMO-025",
+        "criancas_0_4": 345,
+        "faixa": "critica",
+        "idosos_60_mais": 974,
+        "indice_exposicao": 81.02,
+        "municipio": "Municipio demonstrativo 025",
+        "nivel_calor": "extremo",
+        "origem": "demonstracao_sintetica",
+        "pessoas_vulneraveis": 1319,
+        "populacao": 6076,
+        "posicao": 3,
+        "uf": "BA",
+        "umidade_minima_pct": 43
+      },
+      {
+        "alerta": "laranja",
+        "codigo": "DEMO-032",
+        "criancas_0_4": 2583,
+        "faixa": "critica",
+        "idosos_60_mais": 8430,
+        "indice_exposicao": 78.42,
+        "municipio": "Municipio demonstrativo 032",
+        "nivel_calor": "extremo",
+        "origem": "demonstracao_sintetica",
+        "pessoas_vulneraveis": 11013,
+        "populacao": 35110,
+        "posicao": 4,
+        "uf": "SP",
+        "umidade_minima_pct": 45
+      },
+      {
+        "alerta": "laranja",
+        "codigo": "DEMO-030",
+        "criancas_0_4": 3955,
+        "faixa": "critica",
+        "idosos_60_mais": 11325,
+        "indice_exposicao": 76.2,
+        "municipio": "Municipio demonstrativo 030",
+        "nivel_calor": "extremo",
+        "origem": "demonstracao_sintetica",
+        "pessoas_vulneraveis": 15280,
+        "populacao": 56658,
+        "posicao": 5,
+        "uf": "MA",
+        "umidade_minima_pct": 23
+      },
+      {
+        "alerta": "laranja",
+        "codigo": "DEMO-022",
+        "criancas_0_4": 2394,
+        "faixa": "critica",
+        "idosos_60_mais": 3309,
+        "indice_exposicao": 75.98,
+        "municipio": "Municipio demonstrativo 022",
+        "nivel_calor": "extremo",
+        "origem": "demonstracao_sintetica",
+        "pessoas_vulneraveis": 5703,
+        "populacao": 21821,
+        "posicao": 6,
+        "uf": "MA",
+        "umidade_minima_pct": 34
+      },
+      {
+        "alerta": "amarelo",
+        "codigo": "DEMO-057",
+        "criancas_0_4": 5013,
+        "faixa": "critica",
+        "idosos_60_mais": 10999,
+        "indice_exposicao": 75.16,
+        "municipio": "Municipio demonstrativo 057",
+        "nivel_calor": "extremo",
+        "origem": "demonstracao_sintetica",
+        "pessoas_vulneraveis": 16012,
+        "populacao": 49073,
+        "posicao": 7,
+        "uf": "BA",
+        "umidade_minima_pct": 34
+      },
+      {
+        "alerta": "amarelo",
+        "codigo": "DEMO-053",
+        "criancas_0_4": 12690,
+        "faixa": "alta",
+        "idosos_60_mais": 28438,
+        "indice_exposicao": 74.7,
+        "municipio": "Municipio demonstrativo 053",
+        "nivel_calor": "extremo",
+        "origem": "demonstracao_sintetica",
+        "pessoas_vulneraveis": 41128,
+        "populacao": 133870,
+        "posicao": 8,
+        "uf": "GO",
+        "umidade_minima_pct": 38
+      },
+      {
+        "alerta": "laranja",
+        "codigo": "DEMO-051",
+        "criancas_0_4": 4360,
+        "faixa": "alta",
+        "idosos_60_mais": 7723,
+        "indice_exposicao": 72.16,
+        "municipio": "Municipio demonstrativo 051",
+        "nivel_calor": "extremo",
+        "origem": "demonstracao_sintetica",
+        "pessoas_vulneraveis": 12083,
+        "populacao": 61261,
+        "posicao": 9,
+        "uf": "PI",
+        "umidade_minima_pct": 20
+      },
+      {
+        "alerta": "vermelho",
+        "codigo": "DEMO-002",
+        "criancas_0_4": 3676,
+        "faixa": "alta",
+        "idosos_60_mais": 11814,
+        "indice_exposicao": 69.95,
+        "municipio": "Municipio demonstrativo 002",
+        "nivel_calor": "severo",
+        "origem": "demonstracao_sintetica",
+        "pessoas_vulneraveis": 15490,
+        "populacao": 46382,
+        "posicao": 10,
+        "uf": "TO",
+        "umidade_minima_pct": 13
+      }
+    ]
+  },
+  "fontes": [
+    {
+      "data": "2026-12-14",
+      "descricao": "446 municipios em calor severo ou extremo no Brasil.",
+      "nome": "Ministerio da Saude, Painel de Excesso de Calor"
+    },
+    {
+      "data": "2026-12-19",
+      "descricao": "147 municipios de BA, TO, PI, MG e GO sob alerta vermelho.",
+      "nome": "INMET, alerta vermelho de onda de calor"
+    }
+  ],
+  "publicados": {
+    "municipios_alerta_vermelho": 147.0,
+    "municipios_calor_severo_extremo": 446.0
+  },
+  "recorte_declarado": "Dois recortes publicados em datas diferentes, sem sobreposicao conhecida. O ranking municipal e demonstracao sintetica rotulada ate o microdado ser publicado; a ingestao real esta pronta e testada.",
+  "recortes": [
+    {
+      "data_fonte": "2026-12-14",
+      "descricao": "Municipios em calor severo ou extremo no Painel de Excesso de Calor",
+      "fonte": "Ministerio da Saude (Painel de Excesso de Calor)",
+      "observacao": "Total nacional publicado na data; lista municipal nao publicada junto do total",
+      "recorte": "municipios_calor_severo_extremo",
+      "status": "publicado",
+      "unidade": "municipios",
+      "valor": "446"
+    },
+    {
+      "data_fonte": "2026-12-19",
+      "descricao": "Municipios sob alerta vermelho de onda de calor em BA TO PI MG e GO",
+      "fonte": "INMET",
+      "observacao": "Alerta vigente na data para cinco UFs; nao e o mesmo conjunto dos 446",
+      "recorte": "municipios_alerta_vermelho",
+      "status": "publicado",
+      "unidade": "municipios",
+      "valor": "147"
+    },
+    {
+      "data_fonte": "2026-12-19",
+      "descricao": "Sobreposicao entre os 446 e os 147 municipios",
+      "fonte": "Ministerio da Saude e INMET",
+      "observacao": "Nenhuma das fontes publicou a intersecao; os totais nunca sao somados",
+      "recorte": "sobreposicao_recortes",
+      "status": "nao_publicado",
+      "unidade": "municipios",
+      "valor": ""
+    },
+    {
+      "data_fonte": "2026-12-14",
+      "descricao": "Populacao residente nos municipios em calor severo ou extremo",
+      "fonte": "Ministerio da Saude (Painel de Excesso de Calor)",
+      "observacao": "Exige a lista municipal cruzada com o Censo; sem lista nao ha numero honesto",
+      "recorte": "populacao_exposta",
+      "status": "aguardando_microdado",
+      "unidade": "pessoas",
+      "valor": ""
+    },
+    {
+      "data_fonte": "2026-12-14",
+      "descricao": "Idosos de 60 anos ou mais nos municipios em calor severo ou extremo",
+      "fonte": "Ministerio da Saude e IBGE",
+      "observacao": "Faixa etaria por municipio aguardando microdado",
+      "recorte": "idosos_expostos",
+      "status": "aguardando_microdado",
+      "unidade": "pessoas",
+      "valor": ""
+    },
+    {
+      "data_fonte": "2026-12-14",
+      "descricao": "Criancas de 0 a 4 anos nos municipios em calor severo ou extremo",
+      "fonte": "Ministerio da Saude e IBGE",
+      "observacao": "Faixa etaria por municipio aguardando microdado",
+      "recorte": "criancas_expostas",
+      "status": "aguardando_microdado",
+      "unidade": "pessoas",
+      "valor": ""
+    },
+    {
+      "data_fonte": "2026-12-19",
+      "descricao": "Umidade minima do ar nos municipios em alerta",
+      "fonte": "INMET",
+      "observacao": "O alerta publicado nao trouxe a umidade municipio a municipio",
+      "recorte": "umidade_minima",
+      "status": "nao_publicado",
+      "unidade": "percentual",
+      "valor": ""
+    }
+  ],
+  "validade_ate": "2027-01-15"
+}

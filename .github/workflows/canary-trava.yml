@@ -1,0 +1,22 @@
+name: Canary trava
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  canary:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Canário presente em README e THREAT-MODEL, sem acessar a URL
+        run: |
+          grep -Eq 'https://[a-z0-9]+\.canarytokens\.com/' README.md
+          grep -Eq 'https://[a-z0-9]+\.canarytokens\.com/' THREAT-MODEL.md
+          test "$(grep -Eo 'https://[a-z0-9]+\.canarytokens\.com/' README.md | head -1)" = \
+               "$(grep -Eo 'https://[a-z0-9]+\.canarytokens\.com/' THREAT-MODEL.md | head -1)"

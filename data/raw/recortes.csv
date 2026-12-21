@@ -1,0 +1,8 @@
+recorte,descricao,valor,unidade,status,fonte,data_fonte,observacao
+municipios_calor_severo_extremo,Municipios em calor severo ou extremo no Painel de Excesso de Calor,446,municipios,publicado,Ministerio da Saude (Painel de Excesso de Calor),2026-12-14,Total nacional publicado na data; lista municipal nao publicada junto do total
+municipios_alerta_vermelho,Municipios sob alerta vermelho de onda de calor em BA TO PI MG e GO,147,municipios,publicado,INMET,2026-12-19,Alerta vigente na data para cinco UFs; nao e o mesmo conjunto dos 446
+sobreposicao_recortes,Sobreposicao entre os 446 e os 147 municipios,,municipios,nao_publicado,Ministerio da Saude e INMET,2026-12-19,Nenhuma das fontes publicou a intersecao; os totais nunca sao somados
+populacao_exposta,Populacao residente nos municipios em calor severo ou extremo,,pessoas,aguardando_microdado,Ministerio da Saude (Painel de Excesso de Calor),2026-12-14,Exige a lista municipal cruzada com o Censo; sem lista nao ha numero honesto
+idosos_expostos,Idosos de 60 anos ou mais nos municipios em calor severo ou extremo,,pessoas,aguardando_microdado,Ministerio da Saude e IBGE,2026-12-14,Faixa etaria por municipio aguardando microdado
+criancas_expostas,Criancas de 0 a 4 anos nos municipios em calor severo ou extremo,,pessoas,aguardando_microdado,Ministerio da Saude e IBGE,2026-12-14,Faixa etaria por municipio aguardando microdado
+umidade_minima,Umidade minima do ar nos municipios em alerta,,percentual,nao_publicado,INMET,2026-12-19,O alerta publicado nao trouxe a umidade municipio a municipio

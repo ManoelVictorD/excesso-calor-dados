@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Excesso de Calor em Dados: relatorio</title>
+<style>
+body{font-family:Georgia,serif;background:#fbf0dc;color:#3b2314;margin:0;padding:2rem 1rem}
+main{max-width:62rem;margin:0 auto}h1{color:#c33a12;font-size:2.2rem}
+table{border-collapse:collapse;width:100%;background:#fff8ec;margin:1rem 0}
+th,td{border:1px solid #d9b98a;padding:.5rem;text-align:left}
+.aviso{border-left:.4rem solid #e8910c;padding:.5rem 1rem;background:#fff8ec}
+</style>
+</head>
+<body>
+<main>
+<h1>Quem esta mais exposto ao calor severo</h1>
+<p>Em 14/12/2026, o Painel de Excesso de Calor do Ministerio da Saude
+mostrava <strong>446 municipios</strong>
+em calor severo ou extremo. Em 19/12/2026, o INMET manteve alerta
+vermelho de onda de calor para
+<strong>147 municipios</strong>
+de BA, TO, PI, MG e GO. Sao recortes diferentes, de fontes e datas
+diferentes: a sobreposicao entre os dois conjuntos nao foi publicada,
+entao os totais nunca sao somados neste projeto.</p>
+<p class="aviso">O ranking abaixo usa serie de demonstracao sintetica,
+com semente declarada, porque o microdado municipal cruzado com
+populacao e faixa etaria ainda nao foi publicado. Nenhum municipio
+real aparece no ranking de demonstracao.</p>
+<h2>Recortes declarados</h2>
+<table><thead><tr><th>Recorte</th><th>Valor</th><th>Status</th><th>Fonte e data</th></tr></thead>
+<tbody><tr><td>Municipios em calor severo ou extremo no Painel de Excesso de Calor</td><td>446</td><td>publicado</td><td>Ministerio da Saude (Painel de Excesso de Calor), 2026-12-14</td></tr><tr><td>Municipios sob alerta vermelho de onda de calor em BA TO PI MG e GO</td><td>147</td><td>publicado</td><td>INMET, 2026-12-19</td></tr><tr><td>Sobreposicao entre os 446 e os 147 municipios</td><td>nao publicado</td><td>nao_publicado</td><td>Ministerio da Saude e INMET, 2026-12-19</td></tr><tr><td>Populacao residente nos municipios em calor severo ou extremo</td><td>nao publicado</td><td>aguardando_microdado</td><td>Ministerio da Saude (Painel de Excesso de Calor), 2026-12-14</td></tr><tr><td>Idosos de 60 anos ou mais nos municipios em calor severo ou extremo</td><td>nao publicado</td><td>aguardando_microdado</td><td>Ministerio da Saude e IBGE, 2026-12-14</td></tr><tr><td>Criancas de 0 a 4 anos nos municipios em calor severo ou extremo</td><td>nao publicado</td><td>aguardando_microdado</td><td>Ministerio da Saude e IBGE, 2026-12-14</td></tr><tr><td>Umidade minima do ar nos municipios em alerta</td><td>nao publicado</td><td>nao_publicado</td><td>INMET, 2026-12-19</td></tr></tbody></table>
+<h2>Topo do ranking de demonstracao</h2>
+<table><thead><tr><th>Posicao</th><th>Municipio</th><th>Indice</th><th>Faixa</th><th>Pessoas vulneraveis</th></tr></thead>
+<tbody><tr><td>1</td><td>Municipio demonstrativo 019 (PI)</td><td>88.86</td><td>critica</td><td>1.420</td></tr><tr><td>2</td><td>Municipio demonstrativo 007 (CE)</td><td>84.62</td><td>critica</td><td>17.876</td></tr><tr><td>3</td><td>Municipio demonstrativo 025 (BA)</td><td>81.02</td><td>critica</td><td>1.319</td></tr><tr><td>4</td><td>Municipio demonstrativo 032 (SP)</td><td>78.42</td><td>critica</td><td>11.013</td></tr><tr><td>5</td><td>Municipio demonstrativo 030 (MA)</td><td>76.20</td><td>critica</td><td>15.280</td></tr><tr><td>6</td><td>Municipio demonstrativo 022 (MA)</td><td>75.98</td><td>critica</td><td>5.703</td></tr><tr><td>7</td><td>Municipio demonstrativo 057 (BA)</td><td>75.16</td><td>critica</td><td>16.012</td></tr><tr><td>8</td><td>Municipio demonstrativo 053 (GO)</td><td>74.70</td><td>alta</td><td>41.128</td></tr><tr><td>9</td><td>Municipio demonstrativo 051 (PI)</td><td>72.16</td><td>alta</td><td>12.083</td></tr><tr><td>10</td><td>Municipio demonstrativo 002 (TO)</td><td>69.95</td><td>alta</td><td>15.490</td></tr></tbody></table>
+<p>Recorte valido ate 2027-01-15. Pipeline
+reproduzivel com DuckDB e Polars conferindo os mesmos agregados.</p>
+</main>
+</body>
+</html>

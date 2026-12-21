@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=69,<100"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "excesso-calor-dados"
+version = "1.0.0"
+description = "Excesso de Calor em Dados: 446 municipios em calor severo ou extremo e 147 sob alerta vermelho em analise reproduzivel DuckDB e Polars cruzando alerta, populacao e faixa etaria, com recorte declarado"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.12"
+dependencies = [
+    "duckdb==2.0.1",
+    "polars==2.2.0",
+    "pyarrow==26.0.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==9.2.0",
+    "coverage==7.18.0",
+    "pip-audit==2.10.1",
+    "nbformat==5.10.4",
+    "nbconvert==7.17.2",
+    "ipykernel==6.29.5",
+    "jupyter_client==8.6.3",
+    "mypy==2.5.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.coverage.run]
+source = ["src/excesso_calor_dados"]
+
+[tool.coverage.report]
+fail_under = 90
+show_missing = true
+
+[tool.mypy]
+python_version = "3.12"
+strict = false
+warn_unused_ignores = true
+mypy_path = "src"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E9", "F", "I", "UP", "B", "S"]
+ignore = ["S101"]

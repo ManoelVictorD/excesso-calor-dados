@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.coverage
+htmlcov/
+data/processed/*.duckdb
+*.sarif
+sbom.json
+.stryker-tmp/
+reports/
