@@ -41,7 +41,7 @@ o arquivo inteiro), console com mensagem escondida (gate nos 3
 viewports) e layout quebrado no mobile (screenshot comparado com
 baseline). Divergência aberta conhecida: nenhuma nesta passada.
 
-## Auditoria especializada 2026-12-21 05:30 — AUD-02 layout visual / A149 (Frente A)
+## Auditoria especializada 2026-12-21 05:30: AUD-02 layout visual / A149 (Frente A)
 
 Erro medido ao vivo nas Pages: página com overflow 34 em 320px pelo link longo do repositório; tabela até 775px. Correção de raiz na mesma
 passada: link com overflow-wrap: anywhere, grade encolhe e tabela só rola na caixa focável e nomeada (tabindex/role/aria-label). Sem esconder conteúdo atrás de overflow-x: hidden.
