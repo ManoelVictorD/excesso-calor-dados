@@ -48,7 +48,7 @@ input[type="range"]{min-height:44px;accent-color:var(--brasa);width:100%}
 select:hover,input:hover{border-color:var(--brasa)}
 :focus-visible{outline:3px solid var(--foco);outline-offset:2px}
 #estado{font-weight:600;color:var(--caatinga)}
-.tabela-caixa{overflow-x:auto;background:var(--papel);border:1px solid var(--linha)}
+.tabela-caixa{overflow-x:auto;max-width:100%;min-width:0;background:var(--papel);border:1px solid var(--linha)}
 table{border-collapse:collapse;width:100%;min-width:44rem}
 th,td{padding:.55rem .7rem;text-align:left;border-bottom:1px solid var(--linha)}
 thead th{background:var(--terra);color:var(--creme)}
@@ -81,3 +81,10 @@ td{overflow-wrap:anywhere}
 @media (prefers-reduced-motion:reduce){
   #estado.carregando{animation:none}
 }
+
+/* Auditoria especializada 2026-12-21 (AUD-02/A149): em 320px a página
+   estourava 34px pelo link longo do repositório sem quebra; a tabela
+   larga rola só dentro da caixa focável, nunca na página. */
+a{overflow-wrap:anywhere}
+.moldura>*{min-width:0}
+section{min-width:0}
