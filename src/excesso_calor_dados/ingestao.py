@@ -54,6 +54,17 @@ def ler_municipios(caminho: Path) -> list[dict]:
     municipios: list[dict] = []
     codigos: set[str] = set()
     for numero, linha in enumerate(linhas, start=2):
+        if any(linha[c] is None for c in COLUNAS_OBRIGATORIAS):
+            raise ValueError(f"linha {numero}: campos obrigatorios ausentes")
+        municipio = linha["municipio"].strip()
+        if (
+            not municipio
+            or len(municipio) > 120
+            or municipio[0] in "=+-@\t\r"
+            or any(c in municipio for c in "<>\x00")
+            or any(ord(c) < 32 for c in municipio)
+        ):
+            raise ValueError(f"linha {numero}: municipio fora do dominio seguro")
         codigo = linha["codigo_ibge"].strip()
         if not codigo.isdigit() or len(codigo) != 7:
             raise ValueError(f"linha {numero}: codigo_ibge precisa ter 7 digitos")
@@ -77,7 +88,7 @@ def ler_municipios(caminho: Path) -> list[dict]:
         municipios.append(
             {
                 "codigo": codigo,
-                "municipio": linha["municipio"].strip(),
+                "municipio": municipio,
                 "uf": uf,
                 "populacao": populacao,
                 "idosos_60_mais": idosos,

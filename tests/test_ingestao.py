@@ -62,3 +62,17 @@ def test_ranking_ordenado():
     indices = [m["indice_exposicao"] for m in ranking]
     assert indices == sorted(indices, reverse=True)
     assert [m["posicao"] for m in ranking] == list(range(1, 61))
+
+
+@pytest.mark.parametrize("nome", ["<script>alert(1)</script>", "=cmd|calc", "+2+2", "@SUM(A1)", ""])
+def test_ingestao_municipio_hostil_reprova(tmp_path, nome):
+    # AUD-06 21/12/2026: nome vira HTML (escape) e CSV (planilha);
+    # formula/script na ingestao reprova o arquivo inteiro.
+    linha = f"3106200,{nome},MG,1000,100,50,extremo,vermelho\n"
+    with pytest.raises(ValueError):
+        ler_municipios(_arquivo(tmp_path, CAB + linha))
+
+
+def test_ingestao_linha_curta_reprova_com_valueerror(tmp_path):
+    with pytest.raises(ValueError):
+        ler_municipios(_arquivo(tmp_path, CAB + "3106200,Exemplo,MG\n"))

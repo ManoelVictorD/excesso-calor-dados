@@ -64,3 +64,24 @@ inventado nesta passada focada em layout.
 | AUD-07 full-stack integração | PASSA (mantido) | Fluxo principal intacto na captura local. |
 | AUD-08 arsenal/referências | PASSA (mantido) | Correção segue A149 (matriz de larguras) sem molde novo. |
 | AUD-09 cético independente | PASSA | Re-medição pós-correção nas 5 larguras contra o erro nomeado; nenhum culpado fora de contêiner rolável. |
+
+## Re-verificação 2026-12-21 (auditoria quíntupla, frente B): AUD-03 e AUD-06
+
+Base verificada: HEAD 8c3be919faca. UX conferida no código e nos
+testes: pular para o conteúdo, filtro por UF e nível, busca, peso de
+idosos, estado vazio/erro com próxima ação (role=status), foco
+visível, alvos de 44px, tabela rolável focável e nomeada, links para
+metodologia e fontes. Back-end/dados sondados adversarialmente:
+UF inválida, população negativa e parcelas incompatíveis reprovam;
+nome de município com script ou fórmula de planilha entrava na
+ingestão e linha curta quebrava fora do contrato, corrigidos nesta
+passada em `src/excesso_calor_dados/ingestao.py` com regressão em
+`tests/test_ingestao.py` (escape HTML e textContent já protegiam a
+exibição). Suíte exercitada: 33 testes de UI, ingestão, validação,
+qualidade, fuzz e overflow verdes antes da correção e 22 de ingestão
+e estados de UI verdes depois dela.
+
+| Auditor | Veredito | Evidência |
+|---|---|---|
+| AUD-03 UX e navegação | PASSA | percurso de navegação e fluxo exercitados em `tests/test_estados_ui.py`, foco de teclado visível, alvos tocáveis de 44px e estados vazio e erro conferidos, evidência registrada em 2026-12-21 sobre o HEAD 8c3be919faca |
+| AUD-06 Back-end, API, dados e segurança | PASSA | validação de dados e segurança do back-end conferidas com suíte adversarial em `tests/test_ingestao.py`, injeção de fórmula e script no município corrigida e testada, evidência registrada em 2026-12-21 sobre o HEAD 8c3be919faca |
