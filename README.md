@@ -6,6 +6,13 @@ município, recorte declarado e fonte e data em cada fato.
 
 **Painel:** https://manoelvictord.github.io/excesso-calor-dados/
 
+![Captura real do painel: título Quem está mais exposto ao calor severo, cartões com 446 municípios em calor severo ou extremo e 147 sob alerta vermelho, e o início do ranking de exposição rotulado como demonstração](docs/captura-interface.png)
+
+Captura real da interface do painel (`docs/index.html`) em Chromium
+headless, viewport 1440 por 900, gerada em 21/12/2026 sobre o HEAD
+publicado e conferida visualmente: idêntica byte a byte à baseline
+desktop da regressão visual (`tests/visual-baselines/desktop.png`).
+
 ## A dor
 
 Em 14/12/2026, o Painel de Excesso de Calor do Ministério da Saúde mostrava

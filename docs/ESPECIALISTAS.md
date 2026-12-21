@@ -24,7 +24,7 @@ amarrada ao HEAD publicado e ao CI ao vivo.
 | ESP-15 | Performance | PASSA | orçamento gzip executável em `scripts/perf-budget.mjs`, `lighthouserc.json`, sem fonte externa |
 | ESP-16 | Acessibilidade | PASSA | axe sem critical nem serious, skip link, foco visível, aria-live, alvo de 44px e movimento reduzido |
 | ESP-17 | Código limpo e higiene | PASSA | ruff e mypy no CI, pre-commit com ruff, gitleaks e hooks básicos, módulos pequenos |
-| ESP-18 | Documentação e DX | PASSA | README com dor, método e reprodução, matriz, design, dicionário, dataset card e runbook |
+| ESP-18 | Documentação e DX | PASSA | README com dor, método, reprodução e captura real da interface (`docs/captura-interface.png`, Chromium headless 1440 por 900 em 21/12/2026, idêntica à baseline visual desktop), matriz, design, dicionário, dataset card e runbook |
 | ESP-19 | Release e supply chain | PASSA | pins por versão e SHA, actions.lock verificado, SBOM CycloneDX, Dependabot com cooldown de 7 dias |
 | ESP-20 | Observabilidade e incidente | PASSA | `INCIDENT-RESPONSE.md`, runbook em `docs/RUNBOOK.md`, uptime e frescor agendados, canário A49 |
 | ESP-21 | Dados, ML e IA Aplicada | PASSA | índice com pesos declarados e ajustáveis, cartão do conjunto em `docs/DATASET-CARD.md`, viés da demonstração declarado, humano decide |
