@@ -19,7 +19,7 @@ if __name__ == "__main__":
             "(INMET, BA TO PI MG GO). Recortes diferentes: a sobreposicao "
             "nao foi publicada e os totais nunca sao somados."]},
         {"cell_type": "code", "metadata": {}, "execution_count": 1,
-         "source": ["from excesso_calor_dados.build import construir\n",
+         "source": ["from excesso_calor_dados.build import construir\n", "\n",
                     "metricas = construir()\n", "metricas['publicados']"],
          "outputs": [{"output_type": "execute_result", "execution_count": 1,
                       "metadata": {}, "data": {"text/plain": [repr(pub)]}}]},
