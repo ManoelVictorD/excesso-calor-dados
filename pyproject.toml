@@ -27,7 +27,6 @@ dev = [
     "mypy==2.5.0",
     "ruff==0.17.7",
     "playwright==1.57.0",
-    "pillow==13.0.0",
 ]
 
 [tool.setuptools.packages.find]
