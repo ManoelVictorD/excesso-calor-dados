@@ -23,7 +23,7 @@ dev = [
     "nbformat==5.10.4",
     "nbconvert==7.17.2",
     "ipykernel==6.29.5",
-    "jupyter_client==8.6.3",
+    "jupyter_client==8.10.0",
     "mypy==2.5.0",
     "ruff==0.17.7",
     "playwright==1.57.0",
