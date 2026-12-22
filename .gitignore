@@ -9,3 +9,4 @@ data/processed/*.duckdb
 sbom.json
 .stryker-tmp/
 reports/
+.ruff_cache/
