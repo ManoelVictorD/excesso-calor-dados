@@ -28,3 +28,12 @@ amarrada ao HEAD publicado e ao CI ao vivo.
 | ESP-19 | Release e supply chain | PASSA | pins por versão e SHA, actions.lock verificado, SBOM CycloneDX, Dependabot com cooldown de 7 dias |
 | ESP-20 | Observabilidade e incidente | PASSA | `INCIDENT-RESPONSE.md`, runbook em `docs/RUNBOOK.md`, uptime e frescor agendados, canário A49 |
 | ESP-21 | Dados, ML e IA Aplicada | PASSA | índice com pesos declarados e ajustáveis, cartão do conjunto em `docs/DATASET-CARD.md`, viés da demonstração declarado, humano decide |
+
+## ESP-20, runbook no detector endurecido (2026-12-23)
+
+Veredito: aprovado após correção. O `docs/RUNBOOK.md` foi completado
+na passada especialistas ESP-15 a ESP-21 de 2026-12-23 com os cinco
+temas de operação, subida, saúde, diagnóstico, rollback e escalação,
+com comandos e caminhos reais desta stack, preservando o conteúdo
+válido anterior. Verificação local pela função `runbook_operacao_ok`
+do detector endurecido antes do push, sem tema faltante.
