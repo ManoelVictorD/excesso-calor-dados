@@ -37,3 +37,34 @@ temas de operação, subida, saúde, diagnóstico, rollback e escalação,
 com comandos e caminhos reais desta stack, preservando o conteúdo
 válido anterior. Verificação local pela função `runbook_operacao_ok`
 do detector endurecido antes do push, sem tema faltante.
+
+## Passada ESP-08 a ESP-14 de 2026-12-27 (baseline A183)
+
+Base conferida: f22e51f. Análise reproduzível com DuckDB e Polars
+cruzando alerta de calor, população e faixa etária por município, com
+painel estático e recorte declarado.
+
+- ESP-08 desktop: N/A. Não há aplicativo desktop; o produto é
+  pipeline de dados em Python e painel estático publicado.
+- ESP-09 IoT: N/A. Nenhum sensor ou firmware próprio; os alertas são
+  dados públicos já publicados, ingeridos de arquivos do recorte.
+- ESP-10 limitação adaptativa no cliente: N/A nomeado. O pipeline lê
+  arquivos locais do recorte e o painel não chama API; não existe
+  cliente de serviço com cota no produto. A decisão, com o gatilho de
+  revisão, está em docs/SLO.md. O conferidor de links do CI é
+  ferramenta de manutenção, sequencial e com teto próprio, não cliente
+  do produto.
+- ESP-11 WebSocket com origem estranha: N/A. Painel estático sem
+  servidor próprio e sem WebSocket em código ou dependência.
+- ESP-12 teste decidido antes da entrega (SSDF PW.8): PASSA. Tipos
+  pelo ponto cego da revisão: partição das faixas do índice com
+  valores inválidos, validação de recorte e de manifesto, fuzz de
+  ingestão e conferência de frescor já no CI. Achado triado: índice
+  fora de 0 a 100 e não finito são recusados com erro nomeado, nunca
+  viram rótulo silencioso no painel.
+- ESP-13 governança em privacidade (LGPD, art. 50): PASSA pelo
+  programa proporcional registrado em PRIVACY.md, com a ausência de
+  dado pessoal fundamentada no fluxo real de agregados públicos.
+- ESP-14 partição de equivalência (ISTQB 4.2.1): PASSA, 7 de 7
+  partições do faixa_exposicao em tests/test_particao_faixa_a183.py,
+  incluindo abaixo de zero, acima de cem e não finito.
