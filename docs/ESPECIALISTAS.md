@@ -68,3 +68,20 @@ painel estático e recorte declarado.
 - ESP-14 partição de equivalência (ISTQB 4.2.1): PASSA, 7 de 7
   partições do faixa_exposicao em tests/test_particao_faixa_a183.py,
   incluindo abaixo de zero, acima de cem e não finito.
+
+## ESP-15 a ESP-21 (2026-12-28)
+
+Matriz conferida no código e aplicada nesta passada. ESP-15 N/A:
+mapas e ranking são desenho e tabela nas páginas; a captura da interface vive no README, fora da página, sem srcset de conteúdo. ESP-16 PASSA: três páginas publicadas com títulos próprios e distintos (exposição, metodologia e fontes), mais o relatório com título dele. ESP-17 PASSA:
+varredura sem captura vazia; o único pulo, arquivo ilegível no check-links, ficou declarado. ESP-18 PASSA: .env.example novo só com CI, que é a única variável lida, e proteção de .env no .gitignore sem esconder o exemplo. ESP-19 PASSA: A revisão de dependência do ci.yml é só para pull request e reprova severidade alta, com ação fixada por SHA completo. ESP-20 PASSA: Quando chamar uma pessoa ficou definido no docs/SLO.md, exigindo urgência, ação possível e impacto visível juntos. ESP-21 N/A:
+índice de exposição por pesos declarados sobre dado publicado e demonstração sintética rotulada, sem treino nem inferência servida.
+
+| Prática | Resultado |
+| --- | --- |
+| ESP-15 imagem responsiva | N/A |
+| ESP-16 título por página ou vista | PASSA |
+| ESP-17 exceção nunca ignorada | PASSA |
+| ESP-18 ambiente documentado | PASSA |
+| ESP-19 revisão de dependência no PR | PASSA |
+| ESP-20 alerta acionável | PASSA |
+| ESP-21 esquema de dados de modelo | N/A |

@@ -10,3 +10,8 @@ sbom.json
 .stryker-tmp/
 reports/
 .ruff_cache/
+
+# Ambiente local nunca entra; o exemplo documentado entra.
+.env
+.env.*
+!.env.example
